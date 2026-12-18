@@ -1,0 +1,162 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(45deg, #4facfe 0%, #c471ed 50%, #f64f59 100%);
+}
+
+.login-card {
+  background: #ffffff;
+  width: 380px;
+  padding: 40px 35px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  
+}
+
+.login-card h2 {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  color: #333333;
+  margin-bottom: 30px;
+}
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 13px;
+  font-weight: 500;
+  color: #333333;
+  margin-bottom: 6px;
+}
+
+.input-field {
+  display: flex;
+  align-items: center;
+  border-bottom: 1.5px solid #d9d9d9;
+  padding-bottom: 8px;
+  transition: border-color 0.3s;
+}
+
+.input-field:focus-within {
+  border-bottom-color: #a64bf4;
+}
+
+.input-field i {
+  color: #adadad;
+  font-size: 16px;
+  margin-right: 12px;
+}
+
+.input-field input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 14px;
+  color: #333333;
+}
+
+.input-field input::placeholder {
+  color: #adadad;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(to right, #4facfe, #c471ed, #f64f59);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+.login-btn:hover {
+  opacity: 0.9;
+}
+
+.social-section {
+  text-align: center;
+  margin-top: 35px;
+}
+
+.social-section p,
+.bottom-signup p {
+  font-size: 12px;
+  color: #666666;
+  margin-bottom: 15px;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.social-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 16px;
+  transition: transform 0.2s;
+}
+
+.social-btn img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.social-btn:hover {
+  transform: scale(1.08);
+}
+
+.facebook {
+  background-color: #1877F2 ;
+}
+
+.twitter {
+  background-color: #1da1f2;
+}
+
+.google {
+  background-color: #FF6E14;
+}
+
+.bottom-signup {
+  text-align: center;
+  margin-top: 55px;
+}
+
+.bottom-signup a {
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  color: #333333;
+  letter-spacing: 0.5px;
+}
+
+.bottom-signup a:hover {
+  color: #a64bf4;
+}
